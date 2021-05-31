@@ -43,5 +43,5 @@ https://www.youtube.com/watch?v=FyshjtkuCZ4
 * Aplicar los conocimientos par la creación de un servidor TFTP mediante una investigación que permita conectar un cliente a un servidor y transferir imágenes.
 
 ## Específicos: 
-*Realizar una conexión Cliente-Servidor en Java.
+* Realizar una conexión Cliente-Servidor en Java.
 * Investigar el proceso de creación de un servidor TFTP.

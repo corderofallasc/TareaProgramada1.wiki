@@ -1,7 +1,9 @@
 ## Descripción del proyecto: 
-                            Este proyecto tiene como propósito crear un servidor TFTP, en el lenguaje de programación Java, permitiendo una conexión con base de datos, con el gestor de datos SQL Management Studio, que permita transferir archivos de tipo jpg, png y pmp, mediante sockets.
+
+Este proyecto tiene como propósito crear un servidor TFTP, en el lenguaje de programación Java, permitiendo una conexión con base de datos, con el gestor de datos SQL Management Studio, que permita transferir archivos de tipo jpg, png y pmp, mediante sockets.
 
 ## Requerimientos
+
 La Corporación Límite Infinito es una multinacional dedicada a la venta de productos básicos de alimentación y cuenta con una cadena de supermercados en Costa Rica, Chile,Japón, Holanda y Canadá. Las oficinas centrales de la empresa se encuentran en Berlín, Alemania. Por lo que sus ejecutivos deben desplazarse frecuentemente a diferentes países y la dirección general está preocupada por mantener respaldos de los datos de cada usuario. Por lo que el departamento de desarrollo debe implementar un sistema para realizar copias
 automáticas de los archivos de los usuarios, y los últimos cambios que se realizan a los
 archivos.
@@ -38,7 +40,7 @@ https://www.youtube.com/watch?v=FyshjtkuCZ4
 # Objetivos
 
 ## General: 
-* Aplicar os conocimientos par la creación de un servidor TFTP mediante una investigación que permita conectar un cliente a un servidor y transferir imágenes.
+* Aplicar los conocimientos par la creación de un servidor TFTP mediante una investigación que permita conectar un cliente a un servidor y transferir imágenes.
 
 ## Específicos: 
 *Realizar una conexión Cliente-Servidor en Java.

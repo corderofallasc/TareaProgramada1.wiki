@@ -7,6 +7,7 @@ Inicio del servidor
 En este apartado es donde se controla la autenticación de los clientes. En la ventana los usuarios ingresan su "usuario" y "contraseña" y pueden iniciar sesión o bien registrarse por primera vez. La interfaz de inicio se visualiza como en la figura 1.1
 
 #Figura 1.1
+![Figura1](https://github.com/corderofallasc/TareaProgramada1/tree/Develop/Imagenes)
 
 
 Si el usuario ingresa por primera vez, debe presionar el botón registrar y le saldrá un mensaje de éxito como se muestra en la figura 1.2

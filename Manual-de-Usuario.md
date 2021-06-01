@@ -14,6 +14,7 @@ En este apartado es donde se controla la autenticación de los clientes. En la v
 Si el usuario ingresa por primera vez, debe presionar el botón registrar y le saldrá un mensaje de éxito como se muestra en la figura 1.2
 
 #Figura 1.2
+![](https://github.com/corderofallasc/TareaProgramada1/blob/master/Imagenes/manual2_sql.JPG)
  
 Una vez registrado en el sistema, el usuario puede ingresar sus datos y presionar el botón de iniciar sesión. El sistema le mostrará un mensaje de éxito, como se muestra en la siguiente figura 1.3
 
